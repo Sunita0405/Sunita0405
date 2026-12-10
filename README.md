@@ -1,4 +1,4 @@
-\<!-- 🌌 SUNITA YADAV | PURPLE NEON GITHUB PROFILE -->
+\🌌 SUNITA YADAV | PURPLE NEON GITHUB PROFILE 
 
 \<div align="center">
 
