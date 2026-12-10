@@ -1,35 +1,24 @@
-\<!-- SUNITA YADAV | PURPLE NEON GITHUB PROFILE -->
+<div align="center"> <a href="https://www.gitskins.com/github-profile-readme-generator"> <img src="https://www.gitskins.com/api/readme-reference/hero?username=Sunita0405&theme=neon&role=Aspiring%20Full%20Stack%20Developer&location=CGC%20University&v=readme-reference-2" width="100%" alt="Sunita Yadav Profile Banner"/> <a href="https://github.com/DenverCoder1/readme-typing-svg"> <img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=24&pause=900&color=BD7BFF&center=true&vCenter=true&width=900&height=66&lines=Aspiring+Full+Stack+Developer;B.Tech+Computer+Science+Student;Open+Source+Contributor;Building+Real+World+Projects;Learn+%C2%B7+Build+%C2%B7+Grow+%F0%9F%9A%80" alt="Typing animation"/> </a>
 
-\<div align="center">
+</div>
+<br/><br/>
 
-\<a href="[https://www.gitskins.com/github-profile-readme-generator](https://www.gitskins.com/github-profile-readme-generator)">
-&#x20; \<img src="[https://www.gitskins.com/api/readme-reference/hero?username=Sunita0405&theme=neon&role=Aspiring%20Full%20Stack%20Developer&location=CGC%20University&v=readme-reference-2](https://www.gitskins.com/api/readme-reference/hero?username=Sunita0405\&theme=neon\&role=Aspiring%20Full%20Stack%20Developer\&location=CGC%20University\&v=readme-reference-2)" width="100%" alt="Sunita Yadav Profile Banner"/>
-\</a>
+<a href="https://github.com/Sunita0405">
+<img src="https://img.shields.io/badge/GitHub-Sunita0405-BD7BFF?style=for-the-badge&labelColor=171126&logo=github" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/sunita-yadav-252919307/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-8B9CFF?style=for-the-badge&labelColor=171126&logo=linkedin" alt="LinkedIn"/>
+</a>
 
-\<br/>
+<br/><br/>
 
-\<a href="[https://github.com/DenverCoder1/readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg)">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=24&pause=900&color=BD7BFF&center=true&vCenter=true&width=900&height=66&lines=Aspiring+Full+Stack+Developer;B.Tech+Computer+Science+Student;Open+Source+Contributor;Building+Real+World+Projects;Learn+%C2%B7+Build+%C2%B7+Grow+%F0%9F%9A%80](https://readme-typing-svg.demolab.com/?font=Orbitron\&weight=600\&size=24\&pause=900\&color=BD7BFF\&center=true\&vCenter=true\&width=900\&height=66\&lines=Aspiring+Full+Stack+Developer;B.Tech+Computer+Science+Student;Open+Source+Contributor;Building+Real+World+Projects;Learn+%C2%B7+Build+%C2%B7+Grow+%F0%9F%9A%80)" alt="Typing animation"/>
-\</a>
+<img src="https://komarev.com/ghpvc/?username=Sunita0405&style=for-the-badge&color=BD7BFF&label=PROFILE+VIEWS" alt="Profile views"/>
 
-\<br/>\<br/>
+</div>
 
-\<a href="[https://github.com/Sunita0405](https://github.com/Sunita0405)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-Sunita0405-BD7BFF?style=for-the-badge&labelColor=171126&logo=github](https://img.shields.io/badge/GitHub-Sunita0405-BD7BFF?style=for-the-badge\&labelColor=171126\&logo=github)" alt="GitHub"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/sunita-yadav-252919307/](https://www.linkedin.com/in/sunita-yadav-252919307/)">
-&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Connect-8B9CFF?style=for-the-badge&labelColor=171126&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-8B9CFF?style=for-the-badge\&labelColor=171126\&logo=linkedin)" alt="LinkedIn"/>
-\</a>
-
-\<br/>\<br/>
-
-\<img src="[https://komarev.com/ghpvc/?username=Sunita0405&style=for-the-badge&color=BD7BFF&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Sunita0405\&style=for-the-badge\&color=BD7BFF\&label=PROFILE+VIEWS)" alt="Profile views"/>
-
-\</div>
-
-\<div align="center">
-&#x20; \<img src="[https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2](https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405\&theme=neon\&v=readme-reference-2)" width="100%" alt="Neon divider"/>
-\</div>
+<div align="center">
+<img src="https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2" width="100%" alt="Neon divider"/>
+</div>
 
 ## ⚡ whoami
 
@@ -49,43 +38,43 @@ const sunita = {
 >
 > **Open to learning, building and collaborating. 🤝**
 
-\<div align="center">
-&#x20; \<img src="[https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2](https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405\&theme=neon\&v=readme-reference-2)" width="100%" alt="Neon divider"/>
-\</div>
+<div align="center">
+<img src="https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2" width="100%" alt="Neon divider"/>
+</div>
 
 ## ⚔️ Tech Arsenal
 
-\<div align="center">
+<div align="center">
 
 **FRONTEND DEVELOPMENT**
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind&perline=8&theme=dark](https://skillicons.dev/icons?i=html,css,js,react,tailwind\&perline=8\&theme=dark)" alt="Frontend skills"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&perline=8&theme=dark" alt="Frontend skills"/>
 
-\<br/>\<br/>
+<br/><br/>
 
 **BACKEND & DATABASE**
 
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb&perline=8&theme=dark](https://skillicons.dev/icons?i=nodejs,express,mongodb\&perline=8\&theme=dark)" alt="Backend skills"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&perline=8&theme=dark" alt="Backend skills"/>
 
-\<br/>\<br/>
+<br/><br/>
 
 **PROGRAMMING & TOOLS**
 
-\<img src="[https://skillicons.dev/icons?i=java,python,git,github,vscode,postman&perline=8&theme=dark](https://skillicons.dev/icons?i=java,python,git,github,vscode,postman\&perline=8\&theme=dark)" alt="Programming tools"/>
+<img src="https://skillicons.dev/icons?i=java,python,git,github,vscode,postman&perline=8&theme=dark" alt="Programming tools"/>
 
-\</div>
+</div>
 
-\<div align="center">
-&#x20; \<img src="[https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2](https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405\&theme=neon\&v=readme-reference-2)" width="100%" alt="Neon divider"/>
-\</div>
+<div align="center">
+<img src="https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2" width="100%" alt="Neon divider"/>
+</div>
 
 ## 🌌 Featured Projects
 
-\<div align="center">
+<div align="center">
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 🟣 SafeCircle
 
@@ -95,12 +84,12 @@ A women-focused safety review platform designed to help users make safer decisio
 
 `React` `Tailwind CSS` `Node.js` `Express` `MongoDB`
 
-\<a href="[https://github.com/Sunita0405/SafeCircle](https://github.com/Sunita0405/SafeCircle)">
-&#x20; \<img src="[https://img.shields.io/badge/VIEW_PROJECT-BD7BFF?style=for-the-badge&labelColor=171126&logo=github](https://img.shields.io/badge/VIEW_PROJECT-BD7BFF?style=for-the-badge\&labelColor=171126\&logo=github)" alt="View SafeCircle"/>
-\</a>
+<a href="https://github.com/Sunita0405/SafeCircle">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-BD7BFF?style=for-the-badge&labelColor=171126&logo=github" alt="View SafeCircle"/>
+</a>
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### 🔐 Password Strength Validator
 
@@ -110,15 +99,15 @@ A web application that evaluates password strength and provides feedback for cre
 
 `JavaScript` `Node.js` `Express` `zxcvbn`
 
-\<a href="[https://github.com/Sunita0405/Password-Strength-Validator](https://github.com/Sunita0405/Password-Strength-Validator)">
-&#x20; \<img src="[https://img.shields.io/badge/VIEW_PROJECT-8B9CFF?style=for-the-badge&labelColor=171126&logo=github](https://img.shields.io/badge/VIEW_PROJECT-8B9CFF?style=for-the-badge\&labelColor=171126\&logo=github)" alt="View Password Strength Validator"/>
-\</a>
+<a href="https://github.com/Sunita0405/Password-Strength-Validator">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-8B9CFF?style=for-the-badge&labelColor=171126&logo=github" alt="View Password Strength Validator"/>
+</a>
 
-\</td>
-\</tr>
+</td>
+</tr>
 
-\<tr>
-\<td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 ### 🚀 Udaan AI
 
@@ -128,41 +117,40 @@ An educational platform designed to identify learning gaps and guide students th
 
 `React` `Node.js` `Express` `MongoDB`
 
-\<a href="[https://github.com/Sunita0405?tab=repositories](https://github.com/Sunita0405?tab=repositories)">   \<img src="[https://img.shields.io/badge/PROJECT_IN_PROGRESS-D78BFF?style=for-the-badge&labelColor=171126](https://img.shields.io/badge/PROJECT_IN_PROGRESS-D78BFF?style=for-the-badge\&labelColor=171126)" alt="Udaan AI in progress"/> \</a>
+<a href="https://github.com/Sunita0405?tab=repositories">
+<img src="https://img.shields.io/badge/PROJECT_IN_PROGRESS-D78BFF?style=for-the-badge&labelColor=171126" alt="Udaan AI in progress"/>
+</a>
 
-\</td> \<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-### ☕ Java Calculator
 
-**Simple Logic. Practical Programming.**
+</td>
+</tr>
+</table>
 
-A Java-based calculator demonstrating programming fundamentals and basic arithmetic operations.
+<br/>
 
-`Java` `OOP` `Problem Solving`
+<a href="https://github.com/Sunita0405?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-BD7BFF?style=for-the-badge&labelColor=171126&logo=github" alt="Explore all projects"/>
+</a>
 
-\<a href="[https://github.com/Sunita0405/calculator-using-java](https://github.com/Sunita0405/calculator-using-java)">   \<img src="[https://img.shields.io/badge/VIEW_PROJECT-9C8CFF?style=for-the-badge&labelColor=171126&logo=github](https://img.shields.io/badge/VIEW_PROJECT-9C8CFF?style=for-the-badge\&labelColor=171126\&logo=github)" alt="View Java Calculator"/> \</a>
+</div>
 
-\</td> \</tr> \</table>
-
-\<br/>
-
-\<a href="[https://github.com/Sunita0405?tab=repositories](https://github.com/Sunita0405?tab=repositories)">   \<img src="[https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-BD7BFF?style=for-the-badge&labelColor=171126&logo=github](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-BD7BFF?style=for-the-badge\&labelColor=171126\&logo=github)" alt="Explore all projects"/> \</a>
-
-\</div>
-
-\<div align="center">
-&#x20; \<img src="[https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2](https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405\&theme=neon\&v=readme-reference-2)" width="100%" alt="Neon divider"/>
-\</div>
+<div align="center">
+<img src="https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2" width="100%" alt="Neon divider"/>
+</div>
 
 ## 💜 Open Source Contributions
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://img.shields.io/badge/OPEN_SOURCE-CONTRIBUTOR-C084FC?style=for-the-badge&labelColor=171126](https://img.shields.io/badge/OPEN_SOURCE-CONTRIBUTOR-C084FC?style=for-the-badge\&labelColor=171126)" alt="Open source contributor"/> \<img src="[https://img.shields.io/badge/GITHUB-PULL_REQUESTS-8B9CFF?style=for-the-badge&labelColor=171126&logo=github](https://img.shields.io/badge/GITHUB-PULL_REQUESTS-8B9CFF?style=for-the-badge\&labelColor=171126\&logo=github)" alt="GitHub pull requests"/>
+<img src="https://img.shields.io/badge/OPEN_SOURCE-CONTRIBUTOR-C084FC?style=for-the-badge&labelColor=171126" alt="Open source contributor"/>
+<img src="https://img.shields.io/badge/GITHUB-PULL_REQUESTS-8B9CFF?style=for-the-badge&labelColor=171126&logo=github" alt="GitHub pull requests"/>
 
 ### 🌍 Contributing to S-Aloha
 
-\</div>
+</div>
 
 I am contributing to **S-Aloha**, an open-source IT service management platform.
 
@@ -171,37 +159,37 @@ I am contributing to **S-Aloha**, an open-source IT service management platform.
 - Learning collaborative development through Git, GitHub, issues and pull requests.
 - Exploring real-world open-source contribution workflows.
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/chrraj7/S-Aloha](https://github.com/chrraj7/S-Aloha)">
-&#x20; \<img src="[https://img.shields.io/badge/EXPLORE_S--ALOHA-9C8CFF?style=for-the-badge&labelColor=171126&logo=github](https://img.shields.io/badge/EXPLORE_S--ALOHA-9C8CFF?style=for-the-badge\&labelColor=171126\&logo=github)" alt="Explore S-Aloha"/>
-\</a>
+<a href="https://github.com/chrraj7/S-Aloha">
+<img src="https://img.shields.io/badge/EXPLORE_S--ALOHA-9C8CFF?style=for-the-badge&labelColor=171126&logo=github" alt="Explore S-Aloha"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
 **Believe in learning, sharing knowledge and building together. ✨**
 
-\</div>
+</div>
 
-\<div align="center">
-&#x20; \<img src="[https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2](https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405\&theme=neon\&v=readme-reference-2)" width="100%" alt="Neon divider"/>
-\</div>
+<div align="center">
+<img src="https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2" width="100%" alt="Neon divider"/>
+</div>
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sunita0405&theme=midnight_purple](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sunita0405\&theme=midnight_purple)" width="95%" alt="GitHub Profile Summary"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sunita0405&theme=midnight_purple" width="95%" alt="GitHub Profile Summary"/>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://streak-stats.demolab.com?user=Sunita0405&theme=midnight-purple&hide_border=true&background=171126&ring=BD7BFF&fire=8B9CFF&currStreakLabel=D78BFF](https://streak-stats.demolab.com?user=Sunita0405\&theme=midnight-purple\&hide_border=true\&background=171126\&ring=BD7BFF\&fire=8B9CFF\&currStreakLabel=D78BFF)" width="95%" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com?user=Sunita0405&theme=midnight-purple&hide_border=true&background=171126&ring=BD7BFF&fire=8B9CFF&currStreakLabel=D78BFF" width="95%" alt="GitHub Streak"/>
 
-\</div>
+</div>
 
-\<div align="center">
-&#x20; \<img src="[https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2](https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405\&theme=neon\&v=readme-reference-2)" width="100%" alt="Neon divider"/>
-\</div>
+<div align="center">
+<img src="https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2" width="100%" alt="Neon divider"/>
+</div>
 
 ## 🌱 Beyond the Code
 
@@ -211,29 +199,28 @@ I am contributing to **S-Aloha**, an open-source IT service management platform.
 - 🤝 Interested in collaboration and community building.
 - 🚀 Always learning something new.
 
-\<div align="center">
-&#x20; \<img src="[https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2](https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405\&theme=neon\&v=readme-reference-2)" width="100%" alt="Neon divider"/>
-\</div>
+<div align="center">
+<img src="https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2" width="100%" alt="Neon divider"/>
+</div>
 
 ## 📬 Let's Connect
 
-\<div align="center">
+<div align="center">
 
-\<a href="mailto\:mail-sy413796\@gmail.com">
-&#x20; \<img src="[https://img.shields.io/badge/Email-Contact_Me-BD7BFF?style=for-the-badge&labelColor=171126&logo=gmail](https://img.shields.io/badge/Email-Contact_Me-BD7BFF?style=for-the-badge\&labelColor=171126\&logo=gmail)" alt="Email"/>
-\</a>
+<a href="mailto:mail-sy413796@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact_Me-BD7BFF?style=for-the-badge&labelColor=171126&logo=gmail" alt="Email"/>
+</a>
 
-\<a href="[https://www.linkedin.com/in/sunita-yadav-252919307/](https://www.linkedin.com/in/sunita-yadav-252919307/)">
-&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Connect-8B9CFF?style=for-the-badge&labelColor=171126&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-8B9CFF?style=for-the-badge\&labelColor=171126\&logo=linkedin)" alt="LinkedIn"/>
-\</a>
+<a href="https://www.linkedin.com/in/sunita-yadav-252919307/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-8B9CFF?style=for-the-badge&labelColor=171126&logo=linkedin" alt="LinkedIn"/>
+</a>
 
-\<a href="[https://github.com/Sunita0405](https://github.com/Sunita0405)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-Follow-9C8CFF?style=for-the-badge&labelColor=171126&logo=github](https://img.shields.io/badge/GitHub-Follow-9C8CFF?style=for-the-badge\&labelColor=171126\&logo=github)" alt="GitHub"/>
-\</a>
+<a href="https://github.com/Sunita0405">
+<img src="https://img.shields.io/badge/GitHub-Follow-9C8CFF?style=for-the-badge&labelColor=171126&logo=github" alt="GitHub"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
 ### 💜 Thanks for visiting my profile!
 
-\</div>
-
+</div>
