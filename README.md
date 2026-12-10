@@ -137,7 +137,7 @@ An educational platform designed to identify learning gaps and guide students th
 
 
 
-
+</br>
 ## 💜 Open Source Contributions
 
 <div align="center">
