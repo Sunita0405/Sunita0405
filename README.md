@@ -239,4 +239,4 @@ I am contributing to **S-Aloha**, an open-source IT service management platform.
 
 **Keep Learning • Keep Building • Keep Growing**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:BD7BFF,50:8B9
+
