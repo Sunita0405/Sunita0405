@@ -77,7 +77,7 @@ const sunita = {
 <img src="https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2" width="100%" alt="Neon divider"/>
 </div>
 
-## 🌌 Featured Projects
+
 ## 🌌 Featured Projects
 
 <div align="center">
