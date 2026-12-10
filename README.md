@@ -78,29 +78,83 @@ const sunita = {
 </div>
 
 ## 🌌 Featured Projects
+## 🌌 Featured Projects
+
+<div align="center">
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### SafeCircle
+### 🟣 SafeCircle
 
 **Women Helping Women Make Safer Choices**
 
-A women-focused safety review platform for evaluating places and services.
+A women-focused safety review platform to help users evaluate places and services.
 
-`React` · `Tailwind` · `Node.js` · `MongoDB`
+`React` `Tailwind CSS` `Node.js` `Express` `MongoDB`
 
 <a href="https://github.com/Sunita0405/SafeCircle">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT-7B5CFF?style=for-the-badge&labelColor=0d1117&logo=github" alt="SafeCircle"/>
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-7B5CFF?style=for-the-badge&labelColor=0d1117&logo=github"/>
 </a>
 
 </td>
 <td width="50%" valign="top">
 
-### Password Strength Validator
+### 🔐 Password Strength Validator
 
 **Building Better Password Habits**
 
+A web application that evaluates password strength and provides feedback for creating stronger passwords.
 
+`JavaScript` `Node.js` `Express` `zxcvbn`
 
+<a href="https://github.com/Sunita0405/Password-Strength-Validator">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-00FFA3?style=for-the-badge&labelColor=0d1117&logo=github"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🚀 Udaan AI
+
+**AI Learning Recovery for Rural Girls**
+
+An educational platform designed to identify learning gaps and guide students through personalized recovery paths.
+
+`React` `Node.js` `Express` `MongoDB`
+
+<a href="https://github.com/Sunita0405">
+<img src="https://img.shields.io/badge/PROJECT_IN_PROGRESS-7B5CFF?style=for-the-badge&labelColor=0d1117"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### ☕ Java Calculator
+
+**Simple Logic. Practical Programming.**
+
+A Java-based calculator demonstrating programming fundamentals and basic arithmetic operations.
+
+`Java` `OOP` `Problem Solving`
+
+<a href="https://github.com/Sunita0405?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORIES-00D9FF?style=for-the-badge&labelColor=0d1117&logo=github"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+**More projects coming soon... ✨**
+
+<a href="https://github.com/Sunita0405?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-7B5CFF?style=for-the-badge&logo=github&labelColor=0d1117"/>
+</a>
+
+</div>
