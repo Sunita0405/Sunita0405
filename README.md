@@ -1,261 +1,419 @@
-# ✨ SUNITA YADAV | Developer Portfolio
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090014,40:301060,100:00D9FF&height=220&section=header&text=SUNiTA%20YADAV&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Innovator%20%7C%20Open%20Source%20Enthusiast&descSize=15&descAlignY=55](https://capsule-render.vercel.app/api?type=waving\&color=0:090014,40:301060,100:00D9FF\&height=220\&section=header\&text=SUNiTA%20YADAV\&fontSize=48\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35\&desc=Developer%20%7C%20Innovator%20%7C%20Open%20Source%20Enthusiast\&descSize=15\&descAlignY=55)" width="100%"/>
-\</p>
+<!-- ===================================================== -->
+<!--                    PURPLE HERO                         -->
+<!-- ===================================================== -->
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=2500&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=B.Tech+Computer+Science+Student;Full+Stack+Web+Developer;Open+Source+Contributor;Problem+Solver;Turning+Ideas+Into+Reality](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=21\&duration=2500\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=B.Tech+Computer+Science+Student;Full+Stack+Web+Developer;Open+Source+Contributor;Problem+Solver;Turning+Ideas+Into+Reality)" />
-\</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Sunita0405&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=Sunita0405\&label=PROFILE+VIEWS\&color=blueviolet\&style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/github/followers/Sunita0405?style=for-the-badge&color=00D9FF&label=FOLLOWERS](https://img.shields.io/github/followers/Sunita0405?style=for-the-badge\&color=00D9FF\&label=FOLLOWERS)"/>
-\</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10002B,30:240046,60:5A189A,100:9D4EDD&height=260&section=header&text=SUNITA%20YADAV&fontSize=65&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=DEVELOPER%20%7C%20CREATOR%20%7C%20DREAMER&descSize=17&descAlignY=58"/>
 
----
+<br/>
 
-## ⚡ 01. WHOAMI
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=900&color=C77DFF&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Sunita+Yadav+%F0%9F%91%8B;Computer+Science+Engineering+Student;Full+Stack+Developer+in+Progress;Open+Source+Contributor;Turning+Ideas+Into+Digital+Experiences+%E2%9C%A8"/>
 
-```javascript
-const sunita = {
-    name: "Sunita Yadav",
-    education: "B.Tech CSE",
-    university: "CGC University",
-    role: "Aspiring Software Developer",
+<br/><br/>
 
-    interests: [
-        "Full Stack Development",
-        "Open Source Development",
-        "Data Structures & Algorithms",
-        "Software Engineering"
-    ],
+<a href="https://github.com/Sunita0405">
+<img src="https://img.shields.io/badge/GITHUB-My%20World-240046?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/sunita-yadav-252919307/">
+<img src="https://img.shields.io/badge/LINKEDIN-Let's%20Connect-7B2CBF?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:mail-sy413796@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-Say%20Hello-C77DFF?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-    languages: ["Java", "JavaScript"],
+<br/><br/>
 
-    technologies: [
-        "React.js",
-        "Node.js",
-        "Express.js",
-        "MongoDB"
-    ],
+<img src="https://komarev.com/ghpvc/?username=Sunita0405&style=for-the-badge&color=7B2CBF&label=PROFILE+VISITORS"/>
 
-    currentlyBuilding: [
-        "Udaan AI",
-        "SafeCircle"
-    ],
+</div>
 
-    currentGoal: "Google Summer of Code 2027",
+<br/>
 
-    philosophy: "Learn continuously. Build meaningfully."
-};
-```
+<!-- ===================================================== -->
+<!--                    INTRODUCTION                       -->
+<!-- ===================================================== -->
 
-- 🎓 Pursuing B.Tech in Computer Science and Engineering.
-- 💻 Passionate about developing useful software applications.
-- 🌱 Learning DSA, software development and open-source workflows.
-- 🚀 Building projects that solve real-world problems.
-- 🤝 Interested in collaborating with developers worldwide.
-- 🎯 Working towards becoming a stronger software engineer.
+<div align="center">
 
----
+## ✦ WELCOME TO MY DIGITAL SPACE ✦
 
-## 🧠 02. TECH ARSENAL
+*Where creativity meets code, and ideas become reality.*
 
-\<p align="center">\<b>PROGRAMMING LANGUAGES\</b>\</p>
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=java,js,python](https://skillicons.dev/icons?i=java,js,python)" />
-\</p>
+</div>
 
-\<p align="center">\<b>FRONTEND DEVELOPMENT\</b>\</p>
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=html,css,react,vite,tailwind](https://skillicons.dev/icons?i=html,css,react,vite,tailwind)" />
-\</p>
+<table>
+<tr>
+<td width="58%" valign="middle">
 
-\<p align="center">\<b>BACKEND DEVELOPMENT\</b>\</p>
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb](https://skillicons.dev/icons?i=nodejs,express,mongodb)" />
-\</p>
+### 👩‍💻 A LITTLE ABOUT ME
 
-\<p align="center">\<b>TOOLS & WORKFLOW\</b>\</p>
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman](https://skillicons.dev/icons?i=git,github,vscode,postman)" />
-\</p>
+Hi! I'm **Sunita Yadav**, a Computer Science Engineering student passionate about building meaningful digital experiences.
+
+I enjoy exploring technologies, solving problems, developing web applications and contributing to open source.
+
+- 🎓 B.Tech in Computer Science Engineering
+- 💻 Interested in Full Stack Development
+- 🌱 Learning and exploring new technologies
+- 🚀 Building real-world projects
+- 🌍 Exploring Open Source Development
+- 🤝 Always open to collaboration
+
+**My philosophy:**
+
+> Dream big. Write code. Build better. Repeat.
+
+</td>
+<td width="42%" align="center" valign="middle">
+
+<img width="100%" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/CREATIVE-THINKER-7B2CBF?style=flat-square"/>
+<img src="https://img.shields.io/badge/ALWAYS-LEARNING-C77DFF?style=flat-square"/>
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🚀 03. FEATURED PROJECTS
+<!-- ===================================================== -->
+<!--                    MY JOURNEY                         -->
+<!-- ===================================================== -->
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<div align="center">
 
-### 🌸 Udaan AI
+## ✨ MY DEVELOPER JOURNEY
 
-**AI Learning Recovery Platform**
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=17&pause=1000&color=C77DFF&center=true&vCenter=true&width=550&lines=Learning+something+new+every+day;Building+projects+with+purpose;Growing+through+open+source;Creating+one+line+at+a+time"/>
 
-A platform designed to identify hidden learning gaps and generate personalized recovery paths for students.
+</div>
 
-**Core features**
+<table>
+<tr>
+<td align="center" width="33%">
 
+<img src="https://img.shields.io/badge/01-LEARN-5A189A?style=for-the-badge"/>
+
+### 📚 Learn
+
+Explore technologies, understand concepts and keep improving.
+
+</td>
+<td align="center" width="33%">
+
+<img src="https://img.shields.io/badge/02-BUILD-7B2CBF?style=for-the-badge"/>
+
+### 💻 Build
+
+Turn ideas into applications and meaningful projects.
+
+</td>
+<td align="center" width="33%">
+
+<img src="https://img.shields.io/badge/03-GROW-C77DFF?style=for-the-badge"/>
+
+### 🌱 Grow
+
+Collaborate, contribute and learn from the community.
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ===================================================== -->
+<!--                    TECH STACK                         -->
+<!-- ===================================================== -->
+
+<div align="center">
+
+# ⚡ MY TECH UNIVERSE
+
+*The tools I use to bring my ideas to life.*
+
+<br/>
+
+### 🎨 FRONTEND DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=dark&perline=5"/>
+
+<br/><br/>
+
+### ⚙️ BACKEND DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark&perline=5"/>
+
+<br/><br/>
+
+### 💻 PROGRAMMING LANGUAGES
+
+<img src="https://skillicons.dev/icons?i=java,python&theme=dark&perline=5"/>
+
+<br/><br/>
+
+### 🛠️ TOOLS & PLATFORMS
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark&perline=5"/>
+
+</div>
+
+---
+
+<!-- ===================================================== -->
+<!--                    PROJECT SHOWCASE                   -->
+<!-- ===================================================== -->
+
+<div align="center">
+
+# 🚀 THINGS I'M BUILDING
+
+*Ideas are easy. Building them is the adventure.*
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/PROJECT%2001-EDUCATION-7B2CBF?style=for-the-badge"/>
+
+# 🎓 UDAAN AI
+
+<img src="https://img.shields.io/badge/LEARNING-RECOVERY-C77DFF?style=flat-square"/>
+
+</div>
+
+An educational platform designed to identify students' learning gaps and create personalized recovery paths.
+
+**Highlights**
+
+- Personalized learning journeys
 - Learning gap identification
-- Personalized learning paths
 - Student progress tracking
-- Teacher dashboard
+- Learning recovery pathways
 
-**Stack:** React, Node.js, Express, MongoDB
+**Tech Stack**
 
-\</td>
-\<td width="50%" valign="top">
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&perline=4"/>
 
-### 🛡️ SafeCircle
+<div align="center">
 
-**Women Helping Women Make Safer Choices**
+<a href="https://github.com/Sunita0405/Udaan-AI">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-5A189A?style=for-the-badge&logo=github"/>
+</a>
 
-A women-focused safety review platform to help people make informed decisions about real-world places.
+</div>
 
-**Core features**
+</td>
+<td width="50%" valign="top">
 
-- Place discovery
-- Safety reviews and ratings
-- Category-based search
-- User authentication
-- Admin dashboard
+<div align="center">
 
-**Stack:** React, Node.js, Express, MongoDB
+<img src="https://img.shields.io/badge/PROJECT%2002-SECURITY-9D4EDD?style=for-the-badge"/>
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+# 🔐 PASSWORD STRENGTH VALIDATOR
 
-### 🔐 Password Strength Validator
+<img src="https://img.shields.io/badge/WEB-SECURITY-C77DFF?style=flat-square"/>
 
-A web-based application that analyzes password strength and gives real-time security feedback.
+</div>
 
-**Core features**
+A web application that evaluates password strength and provides feedback to help users create stronger passwords.
 
-- Password strength analysis
+**Highlights**
+
+- Password strength evaluation
 - Real-time feedback
-- Security-focused API
+- Security-focused validation
+- Clean user interface
 
-**Stack:** HTML, CSS, JavaScript, Node.js, Express
+**Tech Stack**
 
-[View Repository](https://github.com/Sunita0405/Password-Strength-Validator)
+<img src="https://skillicons.dev/icons?i=html,css,js,nodejs&perline=4"/>
 
-\</td>
-\<td width="50%" valign="top">
+<div align="center">
 
-### 🌍 Open Source Journey
+<a href="https://github.com/Sunita0405/Password-Strength-Validator">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-5A189A?style=for-the-badge&logo=github"/>
+</a>
 
-Contributing to real-world open-source software and learning collaborative development.
+</div>
 
-**Focus areas**
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-- Issue investigation
-- Bug fixes
-- Pull requests
-- Code review
-- Documentation
+<div align="center">
 
-[View S-Aloha Contribution](https://github.com/chrraj7/S-Aloha/pull/533)
+<img src="https://img.shields.io/badge/PROJECT%2003-SAFETY-C77DFF?style=for-the-badge"/>
 
-\</td> \</tr> \</table>
+# 🛡️ SAFECIRCLE
 
----
+<img src="https://img.shields.io/badge/WOMEN'S-COMMUNITY-7B2CBF?style=flat-square"/>
 
-## 🌍 04. OPEN SOURCE JOURNEY
+</div>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Open%20Source-Contributor-8A2BE2?style=for-the-badge&logo=github](https://img.shields.io/badge/Open%20Source-Contributor-8A2BE2?style=for-the-badge\&logo=github)"/>   \<img src="[https://img.shields.io/badge/Goal-GSoC%202027-00D9FF?style=for-the-badge](https://img.shields.io/badge/Goal-GSoC%202027-00D9FF?style=for-the-badge)"/> \</p>
+A women-focused safety review platform that helps people make informed decisions through shared experiences and reviews.
 
-I believe open-source development is one of the best ways to learn from experienced developers and build meaningful software.
+**Highlights**
 
-**Currently focusing on:**
+- Place and service reviews
+- Safety-focused categories
+- Community-driven feedback
+- Review management
 
-- Understanding large codebases.
-- Finding and solving meaningful issues.
-- Writing clean and maintainable code.
-- Creating helpful pull requests.
-- Learning through community feedback.
+**Tech Stack**
 
-**Project:** S-Aloha
+<img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,mongodb&perline=4"/>
 
-[Explore my contribution →](https://github.com/chrraj7/S-Aloha/pull/533)
+<div align="center">
 
----
+<a href="https://github.com/Sunita0405">
+<img src="https://img.shields.io/badge/FIND%20PROJECT-5A189A?style=for-the-badge&logo=github"/>
+</a>
 
-## 🏆 05. LEADERSHIP & COMMUNITY
+</div>
 
-### ISTE CGC University Chapter
+</td>
+<td width="50%" valign="middle" align="center">
 
-**Advisor** | February 2026 – Present
+<img width="85%" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
 
-- Advising student initiatives and chapter activities.
-- Supporting technical learning and community development.
-- Collaborating with student teams and faculty.
+### 💡 MORE IDEAS COMING SOON
 
-**Vice President** | June 2025 – February 2026
+Exploring, experimenting and creating new things.
 
-- Helped organize technical workshops and student activities.
-- Supported community building and collaborative learning.
-- Encouraged student participation in technical initiatives.
+**The journey never stops!**
 
----
+<img src="https://img.shields.io/badge/STATUS-KEEP%20BUILDING-C77DFF?style=for-the-badge"/>
 
-## 📚 06. CURRENT LEARNING JOURNEY
-
-| Area                 | Focus                              |
-| -------------------- | ---------------------------------- |
-| Java                 | Programming and DSA                |
-| Web Development      | MERN Stack                         |
-| Git & GitHub         | Open-source workflows              |
-| Software Engineering | Clean code and project development |
-| Problem Solving      | Regular coding practice            |
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 07. GITHUB PERFORMANCE
+<!-- ===================================================== -->
+<!--                    GITHUB ANALYTICS                   -->
+<!-- ===================================================== -->
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Sunita0405&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=8A2BE2](https://github-readme-stats.vercel.app/api?username=Sunita0405\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D9FF\&icon_color=8A2BE2)"/>
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sunita0405&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF](https://github-readme-stats.vercel.app/api/top-langs/?username=Sunita0405\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D9FF)"/>
-\</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<img width="75%" src="[https://streak-stats.demolab.com?user=Sunita0405&theme=tokyonight&hide_border=true&background=0D1117](https://streak-stats.demolab.com?user=Sunita0405\&theme=tokyonight\&hide_border=true\&background=0D1117)"/>
-\</p>
+# 📊 MY GITHUB UNIVERSE
 
----
+*Every contribution is a step forward.*
 
-## 📈 08. CONTRIBUTION ACTIVITY
+<br/>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Sunita0405&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Sunita0405\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%"/>
-\</p>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sunita0405&theme=midnight_purple"/>
 
----
+<br/><br/>
 
-## 🎯 09. MY DEVELOPER GOALS
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sunita0405&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=C77DFF&icon_color=9D4EDD&include_all_commits=true"/>
 
-- [x] Build practical web development projects.
-- [x] Start contributing to open source.
-- [ ] Improve Java and DSA skills.
-- [ ] Contribute to more open-source repositories.
-- [ ] Participate in Google Summer of Code 2027.
-- [ ] Build impactful software products.
-- [ ] Grow as a collaborative developer.
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sunita0405&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=C77DFF"/>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Sunita0405&theme=midnight-purple&hide_border=true&background=0D1117&ring=C77DFF&fire=9D4EDD&currStreakLabel=C77DFF"/>
+
+</div>
 
 ---
 
-## 🤝 10. LET'S CONNECT
+<!-- ===================================================== -->
+<!--                    ACTIVITY GRAPH                     -->
+<!-- ===================================================== -->
 
-\<p align="center">   \<a href="[https://github.com/Sunita0405](https://github.com/Sunita0405)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="[https://www.linkedin.com/in/sunita-yadav-252919307/](https://www.linkedin.com/in/sunita-yadav-252919307/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a> \</p>
+<div align="center">
 
-\<p align="center">   💬 Open to meaningful collaborations, learning opportunities and open-source contributions. \</p>
+# 🌌 MY CODING ACTIVITY
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sunita0405&bg_color=0D1117&color=C77DFF&line=9D4EDD&point=FFFFFF&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Graph"/>
+
+</div>
 
 ---
 
-\<p align="center">   \<b>💜 Code with Purpose. Build with Passion. Grow with Open Source.\</b> \</p>
+<!-- ===================================================== -->
+<!--                    CONTRIBUTION SNAKE                 -->
+<!-- ===================================================== -->
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:301060,100:090014&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00D9FF,50:301060,100:090014\&height=120\&section=footer)"/> \</p>
+<div align="center">
+
+# 🐍 CONTRIBUTION GARDEN
+
+*Growing one contribution at a time.*
+
+<img src="https://raw.githubusercontent.com/Sunita0405/Sunita0405/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+
+</div>
+
+---
+
+<!-- ===================================================== -->
+<!--                    OPEN SOURCE                        -->
+<!-- ===================================================== -->
+
+<div align="center">
+
+# 🌍 OPEN SOURCE & COMMUNITY
+
+<img src="https://img.shields.io/badge/OPEN%20SOURCE-ENTHUSIAST-7B2CBF?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/COMMUNITY-COLLABORATION-C77DFF?style=for-the-badge&logo=opensourceinitiative"/>
+
+<br/><br/>
+
+Passionate about contributing to open-source projects, collaborating with developers and learning through real-world experiences.
+
+<br/>
+
+### 💜 Code is better when we build together.
+
+</div>
+
+---
+
+<!-- ===================================================== -->
+<!--                    CONTACT                            -->
+<!-- ===================================================== -->
+
+<div align="center">
+
+# 💌 LET'S CONNECT
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&pause=1000&color=C77DFF&center=true&vCenter=true&width=650&lines=Have+an+idea%3F+Let's+collaborate!;Let's+create+something+meaningful.;Always+happy+to+connect+with+developers."/>
+
+<br/><br/>
+
+<a href="https://github.com/Sunita0405">
+<img src="https://img.shields.io/badge/GITHUB-My%20Profile-240046?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/sunita-yadav-252919307/">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect%20With%20Me-7B2CBF?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:mail-sy413796@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-Say%20Hello-C77DFF?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**📧 mail-sy413796@gmail.com**
+
+<br/>
+
+### ✦ DREAM. DESIGN. DEVELOP. ✦
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9D4EDD,40:5A189A,100:10002B&height=160&section=footer&animation=fadeIn"/>
+
+</div>
 
