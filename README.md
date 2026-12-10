@@ -128,12 +128,9 @@ An educational platform designed to identify learning gaps and guide students th
 
 `React` `Node.js` `Express` `MongoDB`
 
-\<a href="[https://github.com/Sunita0405?tab=repositories](https://github.com/Sunita0405?tab=repositories)">
-&#x20; \<img src="[https://img.shields.io/badge/PROJECT_IN_PROGRESS-D78BFF?style=for-the-badge&labelColor=171126](https://img.shields.io/badge/PROJECT_IN_PROGRESS-D78BFF?style=for-the-badge\&labelColor=171126)" alt="Udaan AI in progress"/>
-\</a>
+\<a href="[https://github.com/Sunita0405?tab=repositories](https://github.com/Sunita0405?tab=repositories)">   \<img src="[https://img.shields.io/badge/PROJECT_IN_PROGRESS-D78BFF?style=for-the-badge&labelColor=171126](https://img.shields.io/badge/PROJECT_IN_PROGRESS-D78BFF?style=for-the-badge\&labelColor=171126)" alt="Udaan AI in progress"/> \</a>
 
-\</td>
-\<td width="50%" valign="top">
+\</td> \<td width="50%" valign="top">
 
 ### ☕ Java Calculator
 
@@ -143,19 +140,13 @@ A Java-based calculator demonstrating programming fundamentals and basic arithme
 
 `Java` `OOP` `Problem Solving`
 
-\<a href="[https://github.com/Sunita0405/calculator-using-java](https://github.com/Sunita0405/calculator-using-java)">
-&#x20; \<img src="[https://img.shields.io/badge/VIEW_PROJECT-9C8CFF?style=for-the-badge&labelColor=171126&logo=github](https://img.shields.io/badge/VIEW_PROJECT-9C8CFF?style=for-the-badge\&labelColor=171126\&logo=github)" alt="View Java Calculator"/>
-\</a>
+\<a href="[https://github.com/Sunita0405/calculator-using-java](https://github.com/Sunita0405/calculator-using-java)">   \<img src="[https://img.shields.io/badge/VIEW_PROJECT-9C8CFF?style=for-the-badge&labelColor=171126&logo=github](https://img.shields.io/badge/VIEW_PROJECT-9C8CFF?style=for-the-badge\&labelColor=171126\&logo=github)" alt="View Java Calculator"/> \</a>
 
-\</td>
-\</tr>
-\</table>
+\</td> \</tr> \</table>
 
 \<br/>
 
-\<a href="[https://github.com/Sunita0405?tab=repositories](https://github.com/Sunita0405?tab=repositories)">
-&#x20; \<img src="[https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-BD7BFF?style=for-the-badge&labelColor=171126&logo=github](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-BD7BFF?style=for-the-badge\&labelColor=171126\&logo=github)" alt="Explore all projects"/>
-\</a>
+\<a href="[https://github.com/Sunita0405?tab=repositories](https://github.com/Sunita0405?tab=repositories)">   \<img src="[https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-BD7BFF?style=for-the-badge&labelColor=171126&logo=github](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-BD7BFF?style=for-the-badge\&labelColor=171126\&logo=github)" alt="Explore all projects"/> \</a>
 
 \</div>
 
@@ -167,8 +158,7 @@ A Java-based calculator demonstrating programming fundamentals and basic arithme
 
 \<div align="center">
 
-\<img src="[https://img.shields.io/badge/OPEN_SOURCE-CONTRIBUTOR-C084FC?style=for-the-badge&labelColor=171126](https://img.shields.io/badge/OPEN_SOURCE-CONTRIBUTOR-C084FC?style=for-the-badge\&labelColor=171126)" alt="Open source contributor"/>
-\<img src="[https://img.shields.io/badge/GITHUB-PULL_REQUESTS-8B9CFF?style=for-the-badge&labelColor=171126&logo=github](https://img.shields.io/badge/GITHUB-PULL_REQUESTS-8B9CFF?style=for-the-badge\&labelColor=171126\&logo=github)" alt="GitHub pull requests"/>
+\<img src="[https://img.shields.io/badge/OPEN_SOURCE-CONTRIBUTOR-C084FC?style=for-the-badge&labelColor=171126](https://img.shields.io/badge/OPEN_SOURCE-CONTRIBUTOR-C084FC?style=for-the-badge\&labelColor=171126)" alt="Open source contributor"/> \<img src="[https://img.shields.io/badge/GITHUB-PULL_REQUESTS-8B9CFF?style=for-the-badge&labelColor=171126&logo=github](https://img.shields.io/badge/GITHUB-PULL_REQUESTS-8B9CFF?style=for-the-badge\&labelColor=171126\&logo=github)" alt="GitHub pull requests"/>
 
 ### 🌍 Contributing to S-Aloha
 
@@ -209,7 +199,9 @@ I am contributing to **S-Aloha**, an open-source IT service management platform.
 
 \</div>
 
-\<div align="center">   \<img src="[https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2](https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405\&theme=neon\&v=readme-reference-2)" width="100%" alt="Neon divider"/> \</div>
+\<div align="center">
+&#x20; \<img src="[https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2](https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405\&theme=neon\&v=readme-reference-2)" width="100%" alt="Neon divider"/>
+\</div>
 
 ## 🌱 Beyond the Code
 
@@ -219,7 +211,9 @@ I am contributing to **S-Aloha**, an open-source IT service management platform.
 - 🤝 Interested in collaboration and community building.
 - 🚀 Always learning something new.
 
-\<div align="center">   \<img src="[https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2](https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405\&theme=neon\&v=readme-reference-2)" width="100%" alt="Neon divider"/> \</div>
+\<div align="center">
+&#x20; \<img src="[https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2](https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405\&theme=neon\&v=readme-reference-2)" width="100%" alt="Neon divider"/>
+\</div>
 
 ## 📬 Let's Connect
 
@@ -242,5 +236,4 @@ I am contributing to **S-Aloha**, an open-source IT service management platform.
 ### 💜 Thanks for visiting my profile!
 
 \</div>
-
 
