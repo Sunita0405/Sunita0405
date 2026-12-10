@@ -193,24 +193,16 @@ I am contributing to **S-Aloha**, an open-source IT service management platform.
 
 ## 📊 GitHub Statistics
 
+
+
 <div align="center">
 
-<a href="https://github.com/Sunita0405">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Sunita0405&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=171126&title_color=BD7BFF&icon_color=8B9CFF&text_color=E6D9FF" alt="GitHub statistics"/>
-</a>
-
-<a href="https://github.com/Sunita0405">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sunita0405&layout=compact&theme=midnight-purple&hide_border=true&bg_color=171126&title_color=BD7BFF&text_color=E6D9FF" alt="Most used languages"/>
-</a>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sunita0405&theme=midnight_purple" width="95%" alt="GitHub Profile Summary"/>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Sunita0405&theme=midnight-purple&hide_border=true&background=171126&ring=BD7BFF&fire=8B9CFF&currStreakLabel=D78BFF" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com?user=Sunita0405&theme=midnight-purple&hide_border=true&background=171126&ring=BD7BFF&fire=8B9CFF&currStreakLabel=D78BFF" width="95%" alt="GitHub Streak"/>
 
-</div>
-
-<div align="center">
-  <img src="https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2" width="100%" alt="Neon divider"/>
 </div>
 
 ## 🌱 Beyond the Code
