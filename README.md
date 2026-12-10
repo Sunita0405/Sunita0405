@@ -135,27 +135,8 @@ An educational platform designed to identify learning gaps and guide students th
 </td>
 <td width="50%" valign="top">
 
-### ☕ Java Calculator
 
-**Simple Logic. Practical Programming.**
 
-A Java-based calculator demonstrating programming fundamentals and basic arithmetic operations.
-
-`Java` `OOP` `Problem Solving`
-
-<a href="https://github.com/Sunita0405?tab=repositories">
-  <img src="https://img.shields.io/badge/VIEW_REPOSITORIES-9C8CFF?style=for-the-badge&labelColor=171126&logo=github" alt="View repositories"/>
-</a>
-
-</td>
-</tr>
-</table>
-
-</div>
-
-<div align="center">
-  <img src="https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2" width="100%" alt="Neon divider"/>
-</div>
 
 ## 💜 Open Source Contributions
 
