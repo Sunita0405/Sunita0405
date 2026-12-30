@@ -23,7 +23,7 @@
   <img src="https://img.shields.io/badge/LinkedIn-Connect-4F46E5?style=for-the-badge&labelColor=0D1117&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
 </a>&nbsp;
 <a href="mailto:sy413796@gmail.com">
-  <img src="https://img.shields.io/badge/Email-sy413796%40gmail.com-0891B2?style=for-the-badge&labelColor=0D1117&logo=gmail&logoColor=FFFFFF" alt="Email" />
+   <img src="https://img.shields.io/badge/Email-Contact_Me-0891B2?style=for-the-badge&labelColor=0D1117&logo=gmail&logoColor=FFFFFF" alt="Email" />
 </a>&nbsp;
 <a href="https://github.com/Sunita0405?tab=repositories">
   <img src="https://img.shields.io/badge/Repositories-Explore-334155?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=FFFFFF" alt="Repositories" />
