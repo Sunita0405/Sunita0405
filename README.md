@@ -1,375 +1,249 @@
-
-<!-- ===================================================== -->
-<!-- SUNITA YADAV | PURPLE NEON GITHUB PROFILE -->
-<!-- ===================================================== -->
+<!-- ================================================================ -->
+<!--  SUNITA YADAV  ·  GITHUB PROFILE README (DARK / LIGHT ADAPTIVE)  -->
+<!-- ================================================================ -->
 
 <div align="center">
 
-<a href="https://github.com/Sunita0405">
-<img src="https://www.gitskins.com/api/readme-reference/hero?username=Sunita0405&theme=neon&role=Aspiring%20Full%20Stack%20Developer&location=CGC%20University&v=readme-reference-2" width="100%" alt="Sunita Yadav Profile Banner"/>
-</a>
-
-<br/>
-
-<a href="https://github.com/DenverCoder1/readme-typing-svg">
-<img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=24&pause=900&color=BD7BFF&center=true&vCenter=true&width=900&height=66&lines=Aspiring+Full+Stack+Developer;B.Tech+Computer+Science+Student;Open+Source+Contributor;Building+Real+World+Projects;Learn+%C2%B7+Build+%C2%B7+Grow+%F0%9F%9A%80" alt="Typing animation"/>
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/Sunita0405">
-<img src="https://img.shields.io/badge/GitHub-Sunita0405-BD7BFF?style=for-the-badge&labelColor=171126&logo=github" alt="GitHub"/>
-</a>
-
-<a href="https://www.linkedin.com/in/sunita-yadav-252919307/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-8B9CFF?style=for-the-badge&labelColor=171126&logo=linkedin" alt="LinkedIn"/>
-</a>
-
-<a href="mailto:mail-sy413796@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-D78BFF?style=for-the-badge&labelColor=171126&logo=gmail" alt="Email"/>
+<!-- HERO BANNER -->
+<a href="https://sunita0405.github.io/sunita-portfolio/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img src="./assets/hero-dark.svg" width="100%" alt="Sunita Yadav — Full-Stack Engineer and AI/RAG Builder" />
+  </picture>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Sunita0405&style=for-the-badge&color=BD7BFF&label=PROFILE+VIEWS" alt="Profile views"/>
+<!-- PRIMARY ACTION PILLS -->
+<a href="https://sunita0405.github.io/sunita-portfolio/">
+  <img src="https://img.shields.io/badge/Portfolio-Live_Site-7C3AED?style=for-the-badge&labelColor=0D1117&logo=safari&logoColor=FFFFFF" alt="Portfolio" />
+</a>&nbsp;
+<a href="https://www.linkedin.com/in/sunitayadav2204/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-4F46E5?style=for-the-badge&labelColor=0D1117&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
+</a>&nbsp;
+<a href="mailto:sy413796@gmail.com">
+  <img src="https://img.shields.io/badge/Email-sy413796%40gmail.com-0891B2?style=for-the-badge&labelColor=0D1117&logo=gmail&logoColor=FFFFFF" alt="Email" />
+</a>&nbsp;
+<a href="https://github.com/Sunita0405?tab=repositories">
+  <img src="https://img.shields.io/badge/Repositories-Explore-334155?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=FFFFFF" alt="Repositories" />
+</a>
 
 </div>
 
 <br/>
 
-<div align="center">
-<img src="https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2" width="100%" alt="Neon divider"/>
-</div>
-
-<!-- ===================================================== -->
-<!-- ABOUT ME -->
-<!-- ===================================================== -->
-
-## ⚡ whoami
-
-```javascript
-const sunita = {
-    name: "Sunita Yadav",
-    education: "B.Tech CSE | CGC University",
-    role: "Aspiring Full Stack Developer",
-
-    currently: [
-        "Building real-world projects",
-        "Contributing to open source",
-        "Learning System Design",
-        "Practicing Data Structures & Algorithms"
-    ],
-
-    technologies: [
-        "JavaScript",
-        "React.js",
-        "Node.js",
-        "Express.js",
-        "MongoDB",
-        "Java"
-    ],
-
-    interests: [
-        "Full Stack Development",
-        "Open Source",
-        "System Design",
-        "Problem Solving"
-    ],
-
-    goal: "Become a skilled Software Developer",
-
-    motto: "Learn. Build. Improve. Repeat. 🚀"
-};
-```
-
-> Turning ideas into meaningful digital experiences.
-
-> **Open to learning, building, collaborating and contributing. 🤝**
-
-<br/>
-
-<div align="center">
-<img src="https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2" width="100%" alt="Neon divider"/>
-</div>
-
-<!-- ===================================================== -->
-<!-- TECH STACK -->
-<!-- ===================================================== -->
-
-## ⚔️ Tech Arsenal
-
-<div align="center">
-
-### 💻 Frontend Development
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&perline=8&theme=dark" alt="Frontend skills"/>
+<!-- ABOUT BENTO STRIP -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
+  <img src="./assets/about-dark.svg" width="100%" alt="Education, focus areas, and engineering benchmarks" />
+</picture>
 
 <br/><br/>
 
-### ⚙️ Backend & Database
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-dark.svg" width="100%" alt="" />
+</picture>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&perline=8&theme=dark" alt="Backend skills"/>
+<!-- ================================================================ -->
+<!--  FEATURED PROJECTS                                               -->
+<!-- ================================================================ -->
 
-<br/><br/>
-
-### 🧠 Programming & Tools
-
-<img src="https://skillicons.dev/icons?i=java,python,git,github,vscode,postman&perline=8&theme=dark" alt="Programming and tools"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-<img src="https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2" width="100%" alt="Neon divider"/>
-</div>
-
-<!-- ===================================================== -->
-<!-- PROJECTS -->
-<!-- ===================================================== -->
-
-## 🌌 Featured Projects
-
-<div align="center">
+## Featured Projects
 
 <table>
-<tr>
+  <tr>
+    <td width="50%" valign="top">
+      <br/>
+      <strong>UPI Without Internet</strong> &nbsp;<code>FINTECH / JAVA</code>
+      <p><strong>Offline UPI Payment System</strong></p>
+      <ul>
+        <li>Developed an offline UPI payment prototype simulating secure transactions without continuous internet connectivity.</li>
+        <li>Implemented encrypted transaction handling, REST APIs, transaction storage, and synchronization mechanisms to support offline processing and prevent duplicate transactions.</li>
+      </ul>
+      <p><code>Java</code> <code>Spring Boot</code> <code>Spring Data JPA</code> <code>H2 Database</code> <code>RSA</code> <code>AES-GCM</code></p>
+      <a href="https://github.com/Sunita0405/UPI_Without_Internet"><img src="https://img.shields.io/badge/View_Project-7C3AED?style=flat-square&logo=github&logoColor=white" alt="UPI Without Internet repository" /></a>
+      <br/><br/>
+    </td>
+    <td width="50%" valign="top">
+      <br/>
+      <strong>Udaan AI</strong> &nbsp;<code>AI / EDTECH</code>
+      <p>AI-powered learning recovery platform using diagnostic assessments to spot knowledge gaps, generate personalized recovery paths, track mastery, and give teachers a live monitoring dashboard.</p>
+      <p><code>React.js</code> <code>Node.js</code> <code>Express.js</code> <code>MongoDB</code></p>
+      <a href="https://sunita0405.github.io/sunita-portfolio/"><img src="https://img.shields.io/badge/Case_Study-4F46E5?style=flat-square&logo=vercel&logoColor=white" alt="Udaan AI case study" /></a>
+      <br/><br/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <br/>
+      <strong>SafeCircle</strong> &nbsp;<code>FULL-STACK</code>
+      <p>Women-focused safety review platform for PGs, hostels, clinics, gyms, workplaces, and public services — secured with JWT auth, email OTP, bcrypt hashing, and role-based access control.</p>
+      <p><code>React.js</code> <code>Node.js</code> <code>Express.js</code> <code>MongoDB</code> <code>JWT</code></p>
+      <a href="https://sunita0405.github.io/sunita-portfolio/"><img src="https://img.shields.io/badge/Case_Study-0891B2?style=flat-square&logo=vercel&logoColor=white" alt="SafeCircle case study" /></a>
+      <br/><br/>
+    </td>
+    <td width="50%" valign="top">
+      <br/>
+      <strong>Sunita Craft Portfolio</strong> &nbsp;<code>LIVE WEB APP</code>
+      <p>Interactive Minecraft-themed developer portfolio showcasing full-stack architectures, AI/RAG benchmarks, skills inventory, leadership quests, and open-source pull requests.</p>
+      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>GitHub Pages</code></p>
+      <a href="https://sunita0405.github.io/sunita-portfolio/"><img src="https://img.shields.io/badge/Live_Demo-059669?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>&nbsp;
+      <a href="https://github.com/Sunita0405/sunita-portfolio"><img src="https://img.shields.io/badge/Source-1F2937?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
+      <br/><br/>
+    </td>
+  </tr>
+</table>
 
-<td width="50%" valign="top">
+<details>
+  <summary><strong>More Public Repositories</strong></summary>
+  <br/>
 
-### 🟣 SafeCircle
+| Repository | Language | Highlights |
+|:---|:---|:---|
+| [`waste-exchange`](https://github.com/Sunita0405/waste-exchange) | HTML | Community waste exchange web project |
+| [`cgi-guestbook`](https://github.com/Sunita0405/cgi-guestbook) | CSS | Guestbook web interface |
+| [`spotify-clone`](https://github.com/Sunita0405/spotify-clone) | HTML | Front-end Spotify UI clone |
+| [`snake-game-redux-in-c-`](https://github.com/Sunita0405/snake-game-redux-in-c-) | C | Classic terminal snake game |
+| [`calculator-using-java-`](https://github.com/Sunita0405/calculator-using-java-) | Java | Java-based calculator utility |
 
-**Women Helping Women Make Safer Choices**
-
-A women-focused safety review platform that helps users make informed and safer decisions about places and services.
-
-**Tech Stack:**
-
-`React.js` `Tailwind CSS` `Node.js` `Express.js` `MongoDB`
+</details>
 
 <br/>
 
-<a href="https://github.com/Sunita0405/SafeCircle">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-BD7BFF?style=for-the-badge&labelColor=171126&logo=github" alt="View SafeCircle"/>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-dark.svg" width="100%" alt="" />
+</picture>
 
-</td>
+<!-- ================================================================ -->
+<!--  TECH STACK                                                      -->
+<!-- ================================================================ -->
 
-<td width="50%" valign="top">
+## Tech Stack
 
-### 🔐 Password Strength Validator
-
-**Building Better Password Habits**
-
-A web application that evaluates password strength and provides feedback to help users create stronger passwords.
-
-**Tech Stack:**
-
-`JavaScript` `Node.js` `Express.js` `zxcvbn`
-
-<br/>
-
-<a href="https://github.com/Sunita0405/Password-Strength-Validator">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-8B9CFF?style=for-the-badge&labelColor=171126&logo=github" alt="View Password Strength Validator"/>
-</a>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### 🚀 Udaan AI
-
-**AI Learning Recovery for Rural Girls**
-
-An educational platform designed to identify students' learning gaps and generate personalized learning recovery paths.
-
-**Tech Stack:**
-
-`React.js` `Node.js` `Express.js` `MongoDB`
-
-<br/>
-
-<a href="https://github.com/Sunita0405?tab=repositories">
-<img src="https://img.shields.io/badge/PROJECT_IN_PROGRESS-D78BFF?style=for-the-badge&labelColor=171126" alt="Udaan AI"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 💡 More Projects
-
-Exploring new ideas and developing practical applications to improve my software development skills.
-
-<br/><br/>
-
-<a href="https://github.com/Sunita0405?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECTS-9C8CFF?style=for-the-badge&labelColor=171126&logo=github" alt="Explore projects"/>
-</a>
-
-</td>
-
-</tr>
+<table>
+  <tr>
+    <td width="190"><strong>Languages</strong></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,python,js,ts,go&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,python,js,ts,go&theme=light" />
+        <img src="https://skillicons.dev/icons?i=java,python,js,ts,go&theme=dark" height="36" alt="Java, Python, JavaScript, TypeScript, Go" />
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Frontend</strong></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=light" />
+        <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark" height="36" alt="React, Next.js, Tailwind CSS, HTML, CSS" />
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Backend &amp; Data</strong></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,spring,postgres,mongodb,mysql,redis&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,spring,postgres,mongodb,mysql,redis&theme=light" />
+        <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,spring,postgres,mongodb,mysql,redis&theme=dark" height="36" alt="Node.js, Express, FastAPI, Spring Boot, PostgreSQL, MongoDB, MySQL, Redis" />
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Cloud &amp; Tools</strong></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,git,github,vscode,postman&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,git,github,vscode,postman&theme=light" />
+        <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,git,github,vscode,postman&theme=dark" height="36" alt="AWS, Docker, Kubernetes, GitHub Actions, Git, GitHub, VS Code, Postman" />
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>AI / LLM Systems</strong></td>
+    <td>
+      <code>RAG</code> &nbsp;<code>LangChain</code> &nbsp;<code>LangGraph</code> &nbsp;<code>AI Agents</code> &nbsp;<code>FAISS</code> &nbsp;<code>Hybrid Search</code> &nbsp;<code>Vector DBs</code> &nbsp;<code>LLM Evaluation</code>
+    </td>
+  </tr>
 </table>
 
 <br/>
 
-<a href="https://github.com/Sunita0405?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-BD7BFF?style=for-the-badge&labelColor=171126&logo=github" alt="Explore all projects"/>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-dark.svg" width="100%" alt="" />
+</picture>
 
-</div>
+<!-- ================================================================ -->
+<!--  OPEN SOURCE CONTRIBUTIONS                                       -->
+<!-- ================================================================ -->
+
+## Open Source Contributions
+
+| Repository | Pull Request | Status |
+|:---|:---|:---:|
+| **[`adobe/react-spectrum`](https://github.com/adobe/react-spectrum)** | [`#11185` — feat: add `completedKeys` support to `ProgressList`](https://github.com/adobe/react-spectrum/pull/11185) | ![Open](https://img.shields.io/badge/Open-22C55E?style=flat-square) |
+| **[`tafarina-project/tafarina`](https://github.com/tafarina-project/tafarina)** *(formerly S-Aloha)* | [`#533` — Évaluations : corriger le titre de la fiche (#478)](https://github.com/tafarina-project/tafarina/pull/533) | ![Merged](https://img.shields.io/badge/Merged-8B5CF6?style=flat-square) |
+| **[`firstcontributions/first-contributions`](https://github.com/firstcontributions/first-contributions)** | [`#129428` — Add Sunita Yadav to Contributors](https://github.com/firstcontributions/first-contributions/pull/129428) | ![Merged](https://img.shields.io/badge/Merged-8B5CF6?style=flat-square) |
 
 <br/>
 
-<div align="center">
-<img src="https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2" width="100%" alt="Neon divider"/>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-dark.svg" width="100%" alt="" />
+</picture>
 
-<!-- ===================================================== -->
-<!-- OPEN SOURCE -->
-<!-- ===================================================== -->
+<!-- ================================================================ -->
+<!--  ACTIVITY & STATS                                                -->
+<!-- ================================================================ -->
 
-## 💜 Open Source Contributions
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/OPEN_SOURCE-CONTRIBUTOR-C084FC?style=for-the-badge&labelColor=171126" alt="Open source contributor"/>
-
-<img src="https://img.shields.io/badge/GITHUB-PULL_REQUESTS-8B9CFF?style=for-the-badge&labelColor=171126&logo=github" alt="GitHub pull requests"/>
-
-</div>
-
-### 🌍 S-Aloha
-
-Contributing to **S-Aloha**, an open-source IT service management platform.
-
-- Worked on improving the assessment title in the application.
-- Identified and addressed an existing issue.
-- Created and submitted a pull request.
-- Successfully contributed code and documentation improvements.
-- Learned collaborative development through Git, GitHub, issues and pull requests.
+## GitHub Activity
 
 <div align="center">
 
-<a href="https://github.com/chrraj7/S-Aloha/pull/533">
-<img src="https://img.shields.io/badge/VIEW_MERGED_PULL_REQUEST-BD7BFF?style=for-the-badge&labelColor=171126&logo=github" alt="View merged PR"/>
-</a>
-
-<a href="https://github.com/chrraj7/S-Aloha">
-<img src="https://img.shields.io/badge/EXPLORE_S--ALOHA-9C8CFF?style=for-the-badge&labelColor=171126&logo=github" alt="Explore S-Aloha"/>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sunita0405/Sunita0405/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sunita0405/Sunita0405/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/Sunita0405/Sunita0405/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
+</picture>
 
 <br/><br/>
 
-**Believe in learning, sharing knowledge and building together. ✨**
-
-</div>
-
-<br/>
-
-<div align="center">
-<img src="https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2" width="100%" alt="Neon divider"/>
-</div>
-
-<!-- ===================================================== -->
-<!-- GITHUB STATISTICS -->
-<!-- ===================================================== -->
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sunita0405&theme=midnight_purple" width="95%" alt="GitHub Profile Summary"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sunita0405&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sunita0405&theme=default" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sunita0405&theme=github_dark" width="96%" alt="GitHub profile summary card" />
+</picture>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Sunita0405&theme=midnight-purple&hide_border=true&background=171126&ring=BD7BFF&fire=8B9CFF&currStreakLabel=D78BFF" width="95%" alt="GitHub Streak"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Sunita0405&theme=github-dark-blue&hide_border=true&background=131722&ring=A78BFA&fire=67E8F9&currStreakLabel=DDD6FE&sideLabels=94A3B8&dates=64748B&currStreakNum=F0F6FC&sideNums=F0F6FC" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Sunita0405&theme=default&hide_border=true&background=F8FAFC&ring=6D28D9&fire=0284C7&currStreakLabel=4C1D95&sideLabels=475569&dates=64748B&currStreakNum=0F172A&sideNums=0F172A" />
+  <img src="https://streak-stats.demolab.com?user=Sunita0405&theme=github-dark-blue&hide_border=true&background=131722&ring=A78BFA&fire=67E8F9&currStreakLabel=DDD6FE" width="70%" alt="GitHub contribution streak" />
+</picture>
 
 </div>
 
 <br/>
 
+<!-- FOOTER CARD -->
 <div align="center">
-<img src="https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2" width="100%" alt="Neon divider"/>
-</div>
-
-<!-- ===================================================== -->
-<!-- CURRENT FOCUS -->
-<!-- ===================================================== -->
-
-## 🎯 Current Focus
-
-<div align="center">
-
-| Area | Current Focus |
-|:---|:---|
-| 💻 Development | MERN Stack Development |
-| 🧩 Problem Solving | Data Structures & Algorithms |
-| 🏗️ System Design | High-Level & Low-Level Design |
-| 🌍 Open Source | GitHub Contributions |
-| 🚀 Projects | Building Real-World Applications |
-| 📚 Learning | Improving Java & Software Engineering |
-
-</div>
-
-<br/>
-
-<div align="center">
-<img src="https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2" width="100%" alt="Neon divider"/>
-</div>
-
-<!-- ===================================================== -->
-<!-- BEYOND CODE -->
-<!-- ===================================================== -->
-
-## 🌱 Beyond the Code
-
-- 💻 Exploring full-stack web development.
-- 🌍 Contributing to open-source communities.
-- 🧩 Improving problem-solving and programming skills.
-- 🏗️ Learning software architecture and system design.
-- 🤝 Interested in collaboration and community building.
-- 🚀 Always learning something new.
-
-<br/>
-
-<div align="center">
-<img src="https://www.gitskins.com/api/readme-reference/divider?username=Sunita0405&theme=neon&v=readme-reference-2" width="100%" alt="Neon divider"/>
-</div>
-
-<!-- ===================================================== -->
-<!-- CONNECT -->
-<!-- ===================================================== -->
-
-## 📬 Let's Connect
-
-<div align="center">
-
-<a href="mailto:mail-sy413796@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-BD7BFF?style=for-the-badge&labelColor=171126&logo=gmail" alt="Email"/>
-</a>
-
-<a href="https://www.linkedin.com/in/sunita-yadav-252919307/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-8B9CFF?style=for-the-badge&labelColor=171126&logo=linkedin" alt="LinkedIn"/>
-</a>
-
-<a href="https://github.com/Sunita0405">
-<img src="https://img.shields.io/badge/GitHub-Follow-9C8CFF?style=for-the-badge&labelColor=171126&logo=github" alt="GitHub"/>
-</a>
-
-<br/><br/>
-
-### 💜 Thanks for visiting my profile!
-
-**Let's connect, collaborate and create something amazing. 🚀**
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=100&section=footer" width="100%" alt="Purple footer"/>
-
+  <a href="mailto:sy413796@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+      <img src="./assets/footer-dark.svg" width="100%" alt="Thanks for stopping by — let's build something meaningful." />
+    </picture>
+  </a>
 </div>
