@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="196" viewBox="0 0 1200 196" fill="none">
+  <!-- Card 1: Education & Role -->
+  <rect x="1" y="1" width="386" height="194" rx="16" fill="#131722" stroke="#283044" stroke-width="1"/>
+  <rect x="24" y="24" width="36" height="36" rx="10" fill="#1E1B38" stroke="#4C3D8F" stroke-width="1"/>
+  <text x="42" y="47" text-anchor="middle" fill="#C4B5FD" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700">01</text>
+  <text x="72" y="38" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.2">EDUCATION</text>
+  <text x="72" y="56" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">B.Tech CSE · 2024–2028</text>
+  <line x1="24" y1="80" x2="364" y2="80" stroke="#21283B" stroke-width="1"/>
+  <text x="24" y="106" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">CGC University · Computer Science</text>
+  <text x="24" y="132" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Advisor — ISTE CGC (Feb–Dec 2026)</text>
+  <text x="24" y="156" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Former Vice President — ISTE CGC</text>
+
+  <!-- Card 2: Engineering Focus -->
+  <rect x="407" y="1" width="386" height="194" rx="16" fill="#131722" stroke="#283044" stroke-width="1"/>
+  <rect x="430" y="24" width="36" height="36" rx="10" fill="#13253A" stroke="#1E5B7A" stroke-width="1"/>
+  <text x="448" y="47" text-anchor="middle" fill="#67E8F9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700">02</text>
+  <text x="478" y="38" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.2">FOCUS AREAS</text>
+  <text x="478" y="56" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Full-Stack &amp; AI Systems</text>
+  <line x1="430" y1="80" x2="770" y2="80" stroke="#21283B" stroke-width="1"/>
+  <text x="430" y="106" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">MERN, Next.js, FastAPI &amp; PostgreSQL</text>
+  <text x="430" y="132" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Hybrid RAG, FAISS &amp; LLM Evaluation</text>
+  <text x="430" y="156" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">DSA in Java · System Design (HLD/LLD)</text>
+
+  <!-- Card 3: Highlights -->
+  <rect x="813" y="1" width="386" height="194" rx="16" fill="#131722" stroke="#283044" stroke-width="1"/>
+  <rect x="836" y="24" width="36" height="36" rx="10" fill="#132A24" stroke="#1F6F54" stroke-width="1"/>
+  <text x="854" y="47" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700">03</text>
+  <text x="884" y="38" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.2">HIGHLIGHTS</text>
+  <text x="884" y="56" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Security &amp; Open Source</text>
+  <line x1="836" y1="80" x2="1176" y2="80" stroke="#21283B" stroke-width="1"/>
+  <text x="836" y="106" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14"><tspan fill="#A78BFA" font-weight="700">RSA · AES-GCM</tspan> offline UPI prototype</text>
+  <text x="836" y="132" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5"><tspan fill="#67E8F9" font-weight="700">Spring Boot</tspan> · JPA · H2 sync APIs</text>
+  <text x="836" y="156" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5"><tspan fill="#6EE7B7" font-weight="700">3 OSS PRs</tspan> (React Spectrum, Tafarina+)</text>
+</svg>
