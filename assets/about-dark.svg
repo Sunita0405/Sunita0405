@@ -28,7 +28,7 @@
   <text x="884" y="38" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.2">HIGHLIGHTS</text>
   <text x="884" y="56" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Security &amp; Open Source</text>
   <line x1="836" y1="80" x2="1176" y2="80" stroke="#21283B" stroke-width="1"/>
-  <text x="836" y="106" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14"><tspan fill="#A78BFA" font-weight="700">RSA · AES-GCM</tspan> offline UPI prototype</text>
-  <text x="836" y="132" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5"><tspan fill="#67E8F9" font-weight="700">Spring Boot</tspan> · JPA · H2 sync APIs</text>
+  <text x="836" y="106" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14"><tspan fill="#A78BFA" font-weight="700">AES-256-GCM · RSA</tspan> mesh payments</text>
+  <text x="836" y="132" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5"><tspan fill="#67E8F9" font-weight="700">Spring Boot</tspan> · JPA · Hibernate · H2</text>
   <text x="836" y="156" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5"><tspan fill="#6EE7B7" font-weight="700">3 OSS PRs</tspan> (React Spectrum, Tafarina+)</text>
 </svg>

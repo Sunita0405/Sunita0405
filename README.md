@@ -23,7 +23,7 @@
   <img src="https://img.shields.io/badge/LinkedIn-Connect-4F46E5?style=for-the-badge&labelColor=0D1117&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
 </a>&nbsp;
 <a href="mailto:sy413796@gmail.com">
-   <img src="https://img.shields.io/badge/Email-Contact_Me-0891B2?style=for-the-badge&labelColor=0D1117&logo=gmail&logoColor=FFFFFF" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-Contact_Me-0891B2?style=for-the-badge&labelColor=0D1117&logo=gmail&logoColor=FFFFFF" alt="Email" />
 </a>&nbsp;
 <a href="https://github.com/Sunita0405?tab=repositories">
   <img src="https://img.shields.io/badge/Repositories-Explore-334155?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=FFFFFF" alt="Repositories" />
@@ -58,14 +58,16 @@
   <tr>
     <td width="50%" valign="top">
       <br/>
-      <strong>UPI Without Internet</strong> &nbsp;<code>FINTECH / JAVA</code>
-      <p><strong>Offline UPI Payment System</strong></p>
+      <strong>UPI Offline Mesh</strong> &nbsp;<code>FINTECH / JAVA</code>
+      <p><strong>Digital Payments Without Internet</strong></p>
       <ul>
-        <li>Developed an offline UPI payment prototype simulating secure transactions without continuous internet connectivity.</li>
-        <li>Implemented encrypted transaction handling, REST APIs, transaction storage, and synchronization mechanisms to support offline processing and prevent duplicate transactions.</li>
+        <li>Developed a Java-based offline payment prototype using a simulated mesh network and store-and-forward mechanism for low-connectivity environments.</li>
+        <li>Implemented secure payment packet encryption using AES-256-GCM and RSA-OAEP, with duplicate transaction detection.</li>
+        <li>Built Spring Boot backend services and REST APIs to validate payment requests and manage account balances and transaction records.</li>
+        <li>Integrated H2 database with Spring Data JPA and Hibernate for account and transaction management.</li>
       </ul>
-      <p><code>Java</code> <code>Spring Boot</code> <code>Spring Data JPA</code> <code>H2 Database</code> <code>RSA</code> <code>AES-GCM</code></p>
-      <a href="https://github.com/Sunita0405/UPI_Without_Internet"><img src="https://img.shields.io/badge/View_Project-7C3AED?style=flat-square&logo=github&logoColor=white" alt="UPI Without Internet repository" /></a>
+      <p><code>Java</code> <code>Spring Boot</code> <code>Spring Data JPA</code> <code>Hibernate</code> <code>H2 Database</code> <code>AES-256-GCM</code> <code>RSA-OAEP</code></p>
+      <a href="https://github.com/Sunita0405/UPI_Without_Internet"><img src="https://img.shields.io/badge/View_Project-7C3AED?style=flat-square&logo=github&logoColor=white" alt="UPI Offline Mesh repository" /></a>
       <br/><br/>
     </td>
     <td width="50%" valign="top">
