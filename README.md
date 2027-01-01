@@ -248,4 +248,3 @@
       <img src="./assets/footer-dark.svg" width="100%" alt="Thanks for stopping by — let's build something meaningful." />
     </picture>
   </a>
-</div>
