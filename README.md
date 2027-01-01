@@ -238,6 +238,7 @@
 </div>
 
 <br/>
+</div>
 
 <!-- FOOTER CARD -->
 <div align="center">
